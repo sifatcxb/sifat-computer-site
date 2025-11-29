@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sifat Computer</title>
+    <style>
+        /* অ্যানিমেশন কিফ্রেম (Animation Keyframes) */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* CSS is the same as the Bengali version for consistency */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: white; 
+            color: #0056b3; 
+            padding: 10px 20px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            border-bottom: 5px solid #0056b3; 
+        }
+        .logo {
+            max-width: 100px; 
+            height: auto;
+            /* লোগো অ্যানিমেশন */
+            animation: pulse 2s infinite ease-in-out;
+        }
+        .header-content-center {
+            flex-grow: 1; 
+            text-align: center; 
+        }
+        .lang-switcher {
+            color: #0056b3; 
+            text-decoration: none;
+            border: 1px solid #0056b3; 
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            width: 100px; 
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 5px 0; 
+            font-size: 3rem; 
+        }
+        .sifat {
+            color: #0056b3; 
+        }
+        .computer {
+            color: #dc3545; 
+        }
+        .subtitle {
+            margin: 0; 
+            font-size: 1rem; 
+            color: #333; /* 🟢 পরিবর্তন: গাড় কাল (Dark Grey/Black) */
+            /* সাবটাইটেল অ্যানিমেশন */
+            opacity: 0; 
+            animation: fadeIn 1s ease-out 0.5s forwards; 
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .service-box {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .service-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .service-box h3 {
+            color: #0056b3;
+            margin-bottom: 10px;
+        }
+        .contact {
+            background: white;
+            margin-top: 40px;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .btn {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="sifat_computer_logo.png" alt="Sifat Computer Logo" class="logo">
+        
+        <div class="header-content-center">
+            <h1><span class="sifat">SIFAT</span> <span class="computer">COMPUTER</span></h1>
+            <p class="subtitle">Your Trusted IT Solution & Service Point</p>
+        </div>
+        
+        <a href="index.html" class="lang-switcher">বাংলা</a> 
+    </header>
+
+    <div class="container">
+        
+        <h2 style="text-align: center; color: #444;">Our Services</h2>
+        <div class="services">
+            <div class="service-box">
+                <h3>📝 Online Application</h3>
+                <p>Form filling and online applications for government and private jobs.</p>
+            </div>
+            <div class="service-box">
+                <h3>🖨️ Composing & Printing</h3>
+                <p>Bangla and English typing, color and black & white printing.</p>
+            </div>
+            <div class="service-box">
+                <h3>📑 Photocopy & Scanning</h3>
+                <p>Clear photocopying and high-resolution document scanning service.</p>
+            </div>
+            <div class="service-box">
+                <h3>📸 Photo Printing</h3>
+                <p>Passport and stamp size photo editing and printing.</p>
+            </div>
+            <div class="service-box">
+                <h3>🖱️ Computer Accessories</h3>
+                <p>Mouse, keyboard, pen drives, and headphones are available.</p>
+            </div>
+            <div class="service-box">
+                <h3>💻 Windows Setup</h3>
+                <p>Windows and software installation on computers and laptops.</p>
+            </p>
+        </div>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p><strong>Address:</strong> Uttar Fatekharkul Banik Para, Ramu, Cox's Bazar.</p>
+            <p><strong>Mobile:</strong> 01964-564199</p>
+            <p><strong>Email:</strong> sifatcomputercox@gmail.com</p>
+            <br>
+            <a href="tel:01964564199" class="btn">Call Us</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Sifat Computer | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

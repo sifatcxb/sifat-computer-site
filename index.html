@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>সিফাত কম্পিউটার</title>
+    <style>
+        /* অ্যানিমেশন কিফ্রেম (Animation Keyframes) */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* বেসিক ডিজাইন */
+        body {
+            font-family: 'Arial', sans-serif; 
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        
+        /* হেডার বা উপরের অংশ */
+        header {
+            background-color: white; 
+            color: #0056b3; 
+            padding: 10px 20px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            border-bottom: 5px solid #0056b3; /* হেডারের বর্ডার */
+        }
+        /* লোগোর জন্য স্টাইল */
+        .logo {
+            max-width: 100px; 
+            height: auto;
+            /* লোগো অ্যানিমেশন */
+            animation: pulse 2s infinite ease-in-out; 
+        }
+        /* নামের অংশকে মাঝখানে আনার জন্য */
+        .header-content-center {
+            flex-grow: 1; 
+            text-align: center; 
+        }
+        
+        /* ভাষা পরিবর্তন বাটনের স্টাইল */
+        .lang-switcher {
+            color: #0056b3; 
+            text-decoration: none;
+            border: 1px solid #0056b3; 
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            width: 100px; 
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 5px 0; 
+            font-size: 3rem; 
+        }
+        
+        /* নামের দুটি অংশের রঙ */
+        .sifat {
+            color: #0056b3; /* গাড় নীল */
+        }
+        .computer {
+            color: #dc3545; /* লাল রং */
+        }
+        .subtitle {
+            margin: 0; 
+            font-size: 1rem; 
+            color: #333; /* 🟢 পরিবর্তন: গাড় কাল (Dark Grey/Black) */
+            /* সাবটাইটেল অ্যানিমেশন */
+            opacity: 0; 
+            animation: fadeIn 1s ease-out 0.5s forwards; 
+        }
+
+        /* মেইন কন্টেইনার */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* সার্ভিস সেকশন */
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .service-box {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .service-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .service-box h3 {
+            color: #0056b3;
+            margin-bottom: 10px;
+        }
+
+        /* যোগাযোগ সেকশন */
+        .contact {
+            background: white;
+            margin-top: 40px;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .btn {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* ফুটার বা নিচের অংশ */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="sifat_computer_logo.png" alt="সিফাত কম্পিউটার লোগো" class="logo">
+        
+        <div class="header-content-center">
+            <h1><span class="sifat">সিফাত</span> <span class="computer">কম্পিউটার</span></h1>
+            <p class="subtitle">আপনার বিশ্বস্ত আইটি সল্যুশন ও সার্ভিস পয়েন্ট</p>
+        </div>
+        
+        <a href="index-en.html" class="lang-switcher">English</a> 
+    </header>
+
+    <div class="container">
+        
+        <h2 style="text-align: center; color: #444;">আমাদের সেবাসমূহ</h2>
+        <div class="services">
+            <div class="service-box">
+                <h3>📝 অনলাইন আবেদন</h3>
+                <p>সরকারি-বেসরকারি চাকরির আবেদন ও ফর্ম পূরণ করা হয়।</p>
+            </div>
+            <div class="service-box">
+                <h3>🖨️ কম্পোজ ও প্রিন্ট</h3>
+                <p>বাংলা ও ইংরেজি টাইপিং, কালার ও সাদা-কালো প্রিন্ট।</p>
+            </div>
+            <div class="service-box">
+                <h3>📑 ফটোকপি ও স্ক্যান</h3>
+                <p>পরিষ্কার ফটোকপি এবং ডকুমেন্ট স্ক্যানিং সেবা।</p>
+            </div>
+            <div class="service-box">
+                <h3>📸 ছবি প্রিন্ট</h3>
+                <p>পাসপোর্ট ও স্ট্যাম্প সাইজ ছবি এডিটিং ও প্রিন্ট।</p>
+            </div>
+            <div class="service-box">
+                <h3>🖱️ কম্পিউটার এক্সেসরিজ</h3>
+                <p>মাউস, কিবোর্ড, পেনড্রাইভ ও হেডফোন পাওয়া যায়।</p>
+            </div>
+            <div class="service-box">
+                <h3>💻 উইন্ডোজ সেটআপ</h3>
+                <p>কম্পিউটার ও ল্যাপটপে উইন্ডোজ এবং সফটওয়্যার ইন্সটল।</p>
+            </div>
+        </div>
+
+        <div class="contact">
+            <h2>যোগাযোগ করুন</h2>
+            <p><strong>ঠিকানা:</strong> উত্তর ফতেখাঁরকুল বণিক পাড়া, রামু, কক্সবাজার।</p>
+            <p><strong>মোবাইল:</strong> ০১৯৬৪-৫৬৪১৯৯</p>
+            <p><strong>ইমেইল:</strong> sifatcomputercox@gmail.com</p>
+            <br>
+            <a href="tel:01964564199" class="btn">কল করুন</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; ২০২৫ সিফাত কম্পিউটার | সর্বস্বত্ব সংরক্ষিত</p>
+    </footer>
+
+</body>
+</html>
